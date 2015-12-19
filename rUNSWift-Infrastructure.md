@@ -35,7 +35,12 @@ Key directories relating to the python interface:
 
 ## Threads
 
-## Drivers, libraries, libagent and runswift
+## Drivers and libagent
+
+Not sure about drivers?
+Naoqi modules are loaded by libagent [in image/etc/naoqi/autoload.ini](../tree/master/image/etc/naoqi/autoload.ini)
+
+## Libraries, libagent and runswift
 
 ``libagent`` is the library loaded into ``naoqi`` and how ``runswift`` communicates with the robot hardware.
 
