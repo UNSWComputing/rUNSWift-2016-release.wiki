@@ -23,3 +23,6 @@ libagent uses the chest-button to communicate its state (along with speech). It 
 |4		 |Yes|Flash chestboard|
 |hold		 |No|Shut down|
 |hold		 |Yes|Flash various boards, then reboot|
+
+## Head stroke
+runswift can be started or killed by "stroking" the 3 head buttons forwards or backwards.
