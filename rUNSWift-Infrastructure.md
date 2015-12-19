@@ -33,3 +33,20 @@ Key directories relating to the python interface:
     
     This is where the python files that run on the robot are kept. This folder gets synced to the robot by nao_sync. The highest level file here is ```behaviour.py```. This file is run by PythonSkill at the top level. It calls the tick() function on this module, passing it a reference to the blackboard. The function must return a BehaviourRequest instance. Whatever else happens is up to your python architecture and can be customised to match some form of state machine / decision tree / other behaviour system implemented in python.
 
+## Threads
+
+## Drivers, libraries, libagent and runswift
+
+``libagent`` is the library loaded into ``naoqi`` and how ``runswift`` communicates with the robot hardware.
+
+``soccer`` & ``soccer-static`` are the basic hardware-independent modules (perception without cameras, networking threads, etc.). The static version is for ``robot-static``, and the dynamic version is for [[offnao]].
+
+``robot-static`` is ``soccer-static`` with hardware-specific modules (camera, some parts of motion).
+
+``runswift`` is ``robot-static`` with ``main()``.
+
+If you poke around the cmake files, they should correlate with what's said here, but if it doesn't, the cmake files take precedence (and please update this).
+
+## Blackboard
+
+## Networking
