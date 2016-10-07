@@ -11,7 +11,7 @@ Pick a name for the robot. This will be ```<NAME>``` for the rest of this guide.
     number=2
     team=18
     ```
- 
+ TODO: The following robot name locations no longer be needed and we should clean this up.
  * build_setup.sh add the ```<NAME>``` to the list of names on line 28 (Setup of ssh config)
  * nao_sync add the ```<NAME>``` to the list on line 5
 

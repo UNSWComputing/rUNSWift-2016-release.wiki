@@ -17,6 +17,12 @@ You will need a usb with the image flashed.
 
 This is just a guideline - if this exact behaviour doesn't happen, there may not be anything wrong.
 
+## Robot setup
+Once the flashing has completed, the robot will stand up and talk - make sure the robot is sitting down and isn't unstable if you are going to start the flashing and then walk away! 
+Pressing the chest button once makes the robot say "Hello, I am Nao. My internet address is XXX.XXX.XXX.XXX" and maybe some other stuff. If it doesn't say an IP address, 169.254.15.76 should work. 
+
+Plug into the robot with ethernet, and in a browser go to nao.local/ to finish the setup - the in-browser prompts are fairly self-explanatory, and if any step fails, you can easily skip it. Be sure to rename the nao to whatever name you intend to give it, eg. r2d2. 
+
 ## Initial Code Setup
 
 You should have your codebase set up (if not, go to [[Getting Started]]). Now, run the following commands:

@@ -7,6 +7,27 @@ Note: 14.04.02 works, 14.04.03 makes offnao segfault, and 14.04.04 has this issu
 You can run the OS natively on its own partition, or in a VM, it is recommended to have at least a 30Gb partition.
 On Windows, good VM's are VMWare (which CSE students get for [free](http://taggi.cse.unsw.edu.au/FAQ/VMware_Academic_Program/)) and VirtualBox.
 
+### Initial packages
+If you are installing a brand new machine, then you should need to install:
+* git
+
+Additionally, you may find the following packages useful:
+* gitk
+* vim
+* vim-gnome
+
+Finally, it is worth cleaning up space by removing these packages you might not need:
+* LibreOffice
+
+Quick commands:
+
+    sudo apt-get install git gitk vim vim-gnome
+    sudo apt-get purge libreoffice*
+    sudo apt-get autoremove
+
+**Warning:** DO NOT run `sudo apt-get upgrade/update`. This will change the Ubuntu version beyond 14.04.01/02.
+
+
 ## Setting up a github account
  * Create yourself a github account: https://github.com/signup/free
  * Install your ssh public key into your github account at https://github.com/account/ssh.
@@ -17,6 +38,10 @@ On Windows, good VM's are VMWare (which CSE students get for [free](http://taggi
     git config --global user.name "Firstname Lastname"
 
     git config --global user.email "your_email@youremail.com"
+
+While you're here, please remember to [add two-factor authentication (2FA) to your GitHub Account](https://help.github.com/articles/securing-your-account-with-two-factor-authentication-2fa/) if you haven't already.
+
+Good 2FA phone apps include [Google Authenticator](https://support.google.com/accounts/answer/1066447?hl=en) and [Authy](https://www.authy.com/).
 
 ## Setting up the build environment
 
@@ -30,7 +55,7 @@ Before you begin you need to have a few dependencies installed namely: cmake and
 
 Get our repository and run the build script by copy and pasting the following:
 
-    git clone git@github.com:UNSWComputing/rUNSWift-2015-release.git rUNSWift
+    git clone git@github.com:UNSWComputing/rUNSWift.git rUNSWift
     cd rUNSWift
     bin/build_setup.sh
 
@@ -44,13 +69,23 @@ This will:
 
 This can take a long time, maybe half an hour, so now is a good time to go do something else.
 
+Once this is finished, **close all open terminals**. The build setup creates some environment variables, which need to be loaded before you can run any of the runswift code (such as offnao).
+
 
 ## Setting up an Eclipse IDE Project
 You can edit the code from Eclipse CDT. The benefit is it is easier to navigate around the code and you get pre-compiled error warnings as you write the code. The steps are:
  * Download and install Eclipse CDT [here](http://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/kepler/SR2/eclipse-cpp-kepler-SR2-linux-gtk-x86_64.tar.gz).
+  * Altneratively, Eclipse CDT can be installed through apt using the package _eclipse-cdt_
  * Run eclipse CDT.
  * Choose File - Import - C/C++ Existing Code as Makefile Project - Select Linux GCC as Toolchain - Choose the runswift code project path
  * Done!
+
+## Alternatives (CLion and Sublime)
+
+If you are having trouble with Eclipse due to not having enough RAM/getting errors about not having enough Heap space, there are alternatives. 
+* CLion is free for university students if you sign up for a free [JetBrains](https://www.jetbrains.com/student/) account.
+* [Atom](https://atom.io/) is particularly hackable, e.g. install it then type ``atom .`` in any folder 👍 
+* Sublime is also another great free text editor you can check out. 
 
 ## Final Steps
 
