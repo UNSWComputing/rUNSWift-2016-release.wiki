@@ -2,7 +2,7 @@
 
 The OS that currently works without any problems or further changes is **[Ubuntu 14.04.1 LTS 64-bit](http://old-releases.ubuntu.com/releases/trusty/ubuntu-14.04.1-desktop-amd64.iso)** (the long-term release one). Use anything else at your own risk!
 
-Note: 14.04.02 works, 14.04.03 makes offnao segfault, and 14.04.04 has this issue. 
+Note: 14.04.02 works, 14.04.03 makes offnao segfault, and 14.04.04 has this issue.
 
 You can run the OS natively on its own partition, or in a VM, it is recommended to have at least a 30Gb partition.
 On Windows, good VM's are VMWare (which CSE students get for [free](http://taggi.cse.unsw.edu.au/FAQ/VMware_Academic_Program/)) and VirtualBox.
@@ -55,7 +55,7 @@ Before you begin you need to have a few dependencies installed namely: cmake and
 
 Get our repository and run the build script by copy and pasting the following:
 
-    git clone git@github.com:UNSWComputing/rUNSWift.git rUNSWift
+    git clone git@github.com:UNSWComputing/rUNSWift-2016-release.git rUNSWift
     cd rUNSWift
     bin/build_setup.sh
 
@@ -82,10 +82,10 @@ You can edit the code from Eclipse CDT. The benefit is it is easier to navigate 
 
 ## Alternatives (CLion and Sublime)
 
-If you are having trouble with Eclipse due to not having enough RAM/getting errors about not having enough Heap space, there are alternatives. 
+If you are having trouble with Eclipse due to not having enough RAM/getting errors about not having enough Heap space, there are alternatives.
 * CLion is free for university students if you sign up for a free [JetBrains](https://www.jetbrains.com/student/) account.
-* [Atom](https://atom.io/) is particularly hackable, e.g. install it then type ``atom .`` in any folder 👍 
-* Sublime is also another great free text editor you can check out. 
+* [Atom](https://atom.io/) is particularly hackable, e.g. install it then type ``atom .`` in any folder 👍
+* Sublime is also another great free text editor you can check out.
 
 ## Final Steps
 
