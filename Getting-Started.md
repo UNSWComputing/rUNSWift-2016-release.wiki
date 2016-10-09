@@ -2,7 +2,7 @@
 
 The OS that currently works without any problems or further changes is **[Ubuntu 14.04.1 LTS 64-bit](http://old-releases.ubuntu.com/releases/trusty/ubuntu-14.04.1-desktop-amd64.iso)** (the long-term release one). Use anything else at your own risk!
 
-Note: 14.04.02 works, 14.04.03 makes offnao segfault, and 14.04.04 has this issue.
+Note: [14.04.2 LTS](http://old-releases.ubuntu.com/releases/trusty/ubuntu-14.04.2-desktop-amd64.iso) works, 14.04.03 makes offnao segfault, and 14.04.04 has this issue.
 
 You can run the OS natively on its own partition, or in a VM, it is recommended to have at least a 30Gb partition.
 On Windows, good VM's are VMWare (which CSE students get for [free](http://taggi.cse.unsw.edu.au/FAQ/VMware_Academic_Program/)) and VirtualBox.
